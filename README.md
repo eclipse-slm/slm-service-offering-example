@@ -1,1 +1,1 @@
-# slm-service-offering-example
+# fabos-slm-so-test-repo
